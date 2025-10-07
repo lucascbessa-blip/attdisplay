@@ -1,0 +1,14 @@
+#caixa{
+    display: flex;
+    flex-direction: row;
+    font-display: auto;
+   
+}
+#text{
+    display: table-row-group;
+    flex-direction: columns;
+}
+#img{
+    width: 50px;
+    height: 50px;
+}
